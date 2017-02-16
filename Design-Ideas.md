@@ -17,4 +17,4 @@ Ehmar Khan
 
 **Abdul Designs**: [Click here for the PDF file](https://drive.google.com/open?id=0B1WWUl9vD4DEZGh1YUZ0TUVpM1U)
 
-** Munisha Designs : ![](file:///C:/Users/Munisha/Downloads/new%20doc%202017-02-15%2018.23.14_20170215182456.pdf)
+ Munisha Designs : 
