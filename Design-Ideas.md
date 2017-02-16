@@ -1,0 +1,13 @@
+**Design 1**: Confirmation prompt for placement of ship.
+
+* When the user selects a row and column number for the ship placement, a confirmation prompt should be displayed.
+* It's a constraint that lets the user make sure the ship is placed where they intended it to.
+
+**Design 2**: Place the computer's grid next to the user's grid for ease of perception.
+
+* Placing one grid below another restricts the user from comparing their grid with the computer's one, as it leads to the possibility of having to scroll down to observe.
+* Placing the grids next to each other can make the webpage look more compact and well organized.
+
+**Design 3**: If the location being fired at is a hit, change its color.
+
+* This change is visual and helps with learnability of the game for new users.
