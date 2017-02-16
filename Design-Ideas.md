@@ -16,3 +16,4 @@ Ehmar Khan
 * Small feature that can make the game UI feel more interactive and fun.
 
 **Abdul Designs**: [Click here for the PDF file](https://drive.google.com/open?id=0B1WWUl9vD4DEZGh1YUZ0TUVpM1U)
+Munisha Designs : https://mail.google.com/mail/u/1/#sent/15a44bcd7931bf5c?projector=1
