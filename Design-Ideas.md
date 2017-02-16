@@ -14,3 +14,5 @@ Ehmar Khan
 
 * This change is visual and helps with learnability of the game for new users.
 * Small feature that can make the game UI feel more interactive and fun.
+
+Abdul: [Click here for the PDF file](https://drive.google.com/open?id=0B1WWUl9vD4DEZGh1YUZ0TUVpM1U)
