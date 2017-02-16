@@ -1,0 +1,1 @@
+ As a group, we decide our target platform (i.e. type of device) and layout for your updated Battleship game to be the general computer. This makes it easier and user friendly to all. This would be easy and user friendly because one of the most common web browser Google Chrome is available on every desktop/computer. This makes it easy for all to operate the Battleship game.
