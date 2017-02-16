@@ -1,3 +1,5 @@
+Ehmar Khan
+
 **Design 1**: Confirmation prompt for placement of ship.
 
 * When the user selects a row and column number for the ship placement, a confirmation prompt should be displayed.
@@ -11,3 +13,4 @@
 **Design 3**: If the location being fired at is a hit, change its color.
 
 * This change is visual and helps with learnability of the game for new users.
+* Small feature that can make the game UI feel more interactive and fun.
