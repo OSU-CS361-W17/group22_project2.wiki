@@ -1,6 +1,6 @@
 Ehmar Khan
 
-NOTE: Submitted these in class with sketches.
+NOTE: Submitted these in class with drawings.
 
 **Design 1**: Confirmation prompt for placement of ship.
 
